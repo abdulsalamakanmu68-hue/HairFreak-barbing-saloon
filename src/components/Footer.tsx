@@ -8,8 +8,8 @@ const socials = [
 ];
 
 const hours = [
-  { day: "Mon — Fri", time: "9:00 AM — 9:00 PM" },
-  { day: "Saturday", time: "8:00 AM — 10:00 PM" },
+  { day: "Mon — Fri", time: "9:00 AM — 8:00 PM" },
+  { day: "Saturday", time: "9:00 AM — 10:00 PM" },
   { day: "Sunday", time: "12:00 PM — 8:00 PM" },
 ];
 
@@ -74,7 +74,6 @@ const Footer = () => {
 
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} Hair Freak Unisex Salon. All rights reserved.</p>
-          <p>Crafted with <span className="text-gold">♦</span> for style.</p>
         </div>
       </div>
     </footer>

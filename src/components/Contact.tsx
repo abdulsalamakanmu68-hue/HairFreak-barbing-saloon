@@ -14,7 +14,7 @@ const channels: Channel[] = [
   {
     icon: Phone,
     label: "Call Us",
-    value: "+234 XXX XXX XXXX",
+    value: "+234 902 848 1556",
     href: "tel:+234XXXXXXXXXX",
     accent: "from-gold to-amber-500",
   },
@@ -22,21 +22,21 @@ const channels: Channel[] = [
     icon: FaWhatsapp,
     label: "WhatsApp",
     value: "Chat on WhatsApp",
-    href: "https://wa.me/234XXXXXXXXXX",
+    href: "https://wa.me/2347039819790",
     accent: "from-green-500 to-emerald-600",
   },
   {
     icon: FaInstagram,
     label: "Instagram",
     value: "@hairfreaksalon",
-    href: "https://instagram.com/hairfreaksalon",
+    href: "https://instagram.com/hairfreak14",
     accent: "from-pink-500 to-fuchsia-600",
   },
   {
     icon: FaTiktok,
     label: "TikTok",
     value: "@hairfreaksalon",
-    href: "https://tiktok.com/@hairfreaksalon",
+    href: "https://tiktok.com/@Hairfreak1414",
     accent: "from-cyan-400 to-rose-500",
   },
 ];

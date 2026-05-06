@@ -14,7 +14,7 @@ const services: Service[] = [
     icon: GiBeard,
     title: "Men's Haircut",
     description: "Precision cuts, classic fades and modern styles tailored to your look.",
-    price: "From ₦5,000",
+    price: "From ₦3,000",
   },
   {
     icon: PiScissorsBold,
@@ -24,8 +24,8 @@ const services: Service[] = [
   },
   {
     icon: GiHairStrands,
-    title: "Braiding",
-    description: "Box braids, cornrows, knotless and protective styles done right.",
+    title: "Braiding and Locking",
+    description: "Box braids, cornrows, dread locks, knotless and protective styles done right.",
     price: "From ₦10,000",
   },
   {
