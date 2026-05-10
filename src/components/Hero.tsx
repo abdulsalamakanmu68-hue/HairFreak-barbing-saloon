@@ -1,4 +1,4 @@
-import heroImage from "@/assets/hero-salon.jpg";
+import heroImage from "@/assets/hairfreak.jpg";
 import { Calendar, MapPin } from "lucide-react";
 
 const MAPS_URL =
