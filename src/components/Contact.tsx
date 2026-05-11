@@ -36,7 +36,7 @@ const channels: Channel[] = [
     icon: FaTiktok,
     label: "TikTok",
     value: "@hairfreaksalon",
-    href: "https://tiktok.com/@Hairfreak1414",
+    href: "https://tiktok.com/@Hairfreak14",
     accent: "from-cyan-400 to-rose-500",
   },
 ];
