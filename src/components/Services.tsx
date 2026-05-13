@@ -120,9 +120,13 @@ const GalleryModal = ({ isOpen, onClose, service }: GalleryModalProps) => {
             <span className="text-gold font-semibold text-lg">
               {service.price}
             </span>
-            <button className="px-8 py-3 rounded-xl bg-gradient-gold text-primary-foreground font-semibold hover:opacity-90 transition-opacity">
+            <a
+              href="#contact"
+              onClick={onClose}
+              className="px-8 py-3 rounded-xl bg-gradient-gold text-primary-foreground font-semibold hover:opacity-90 transition-opacity"
+            >
               Book Appointment
-            </button>
+            </a>
           </div>
         </div>
       </div>
